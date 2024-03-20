@@ -1,1 +1,1 @@
-Welcome to the piexifjs wiki!
+There is nothing.. yet!
